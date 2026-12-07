@@ -1,3 +1,11 @@
+@font-face {
+  font-family: "Quicksand";
+  src: url("fonts/quicksand-latin.woff2") format("woff2");
+  font-style: normal;
+  font-weight: 500 700;
+  font-display: swap;
+}
+
 :root {
   --cream: #f5ede6;
   --paper: #fffcf7;
@@ -118,18 +126,12 @@ h3 { font-size: clamp(1.36rem, 2.2vw, 1.75rem); }
   line-height: 1.45;
 }
 .lead { max-width: 36rem; color: var(--muted); font-size: 1.07rem; }
-.hero-photo-wrap {
-  margin: 0 0.65rem 0.65rem 0;
-  padding: 0.55rem;
-  border: 1px solid var(--blue);
-  background: var(--paper);
-  box-shadow: 0.65rem 0.65rem 0 var(--blue);
-}
 .hero-photo {
   width: 100%;
   aspect-ratio: 4 / 5;
   object-fit: cover;
   object-position: 50% 48%;
+  border-radius: 0.35rem;
 }
 .hero-links { display: flex; flex-wrap: wrap; gap: 0.5rem 1.2rem; margin-top: 1.1rem; }
 .hero-links a { color: var(--deep-blue); font-size: 0.95rem; }
@@ -295,6 +297,15 @@ h3 { font-size: clamp(1.36rem, 2.2vw, 1.75rem); }
 .event h2 { margin-top: 0.85rem; font-size: clamp(1.75rem, 3.2vw, 2.45rem); }
 .event p { margin-top: 0.5rem; color: var(--muted); }
 
+.beyond-research {
+  font-family: "Quicksand", "Trebuchet MS", sans-serif;
+  font-weight: 500;
+}
+.beyond-research :is(h1, h2, .pet-card figcaption, .paris-sign p:first-child) {
+  font-family: inherit;
+  font-weight: 700;
+}
+
 .first-row { padding-top: 0.7rem; }
 .movement-row {
   display: grid;
@@ -305,11 +316,11 @@ h3 { font-size: clamp(1.36rem, 2.2vw, 1.75rem); }
 .portrait-pair, .pet-grid { display: grid; gap: clamp(0.65rem, 2vw, 1.25rem); }
 .portrait-pair { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 .portrait-pair img { aspect-ratio: 3 / 4; object-fit: cover; }
-.yoga-photo { width: min(100%, 25rem); }
+.portrait-pair .yoga-beach { object-position: 50% 53%; }
 .portrait-pair .dance-studio, .portrait-pair .dance-pavilion { object-position: center bottom; }
 .pet-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
 .pet-card img { aspect-ratio: 5 / 4; object-fit: cover; }
-.pet-card .paris-photo { object-position: 50% 69%; }
+.pet-card .paris-photo { object-position: 50% 77%; }
 .pet-card .tomato-photo { object-position: 50% 27%; }
 .pet-card figcaption { margin-top: 0.48rem; font: 1.25rem var(--display); }
 
