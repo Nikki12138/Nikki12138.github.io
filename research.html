@@ -2,83 +2,141 @@
 <html lang="en">
 <head>
   <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Nikki Du’s coastal modeling research on Hurricane Harvey in Galveston Bay and sediment transport on the Mississippi River Delta Front.">
   <title>Research | Rongqing Du</title>
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
+<a class="skip-link" href="#main">Skip to content</a>
 <header class="site-header">
   <div class="container nav">
     <a class="brand" href="index.html">Rongqing (Nikki) Du</a>
-    <nav class="navlinks">
+    <nav class="navlinks" aria-label="Main navigation">
       <a href="index.html">Home</a>
-      <a class="active" href="research.html">Research</a>
+      <a aria-current="page" href="research.html">Research</a>
       <a href="cv.html">CV</a>
+      <a href="outreach.html">Outreach</a>
+      <a href="beyond-research.html">Beyond Research</a>
     </nav>
   </div>
 </header>
 
-<main>
-<section class="container page-hero">
-  <p class="eyebrow">Research</p>
-  <h1>Coastal sediment transport & geomorphological evolution</h1>
-  <p>I study how river discharge, storms, waves, and circulation control sediment dispersal and seabed change in estuarine and deltaic environments.</p>
-</section>
+<main id="main">
+  <header class="container page-hero">
+    <h1>Coastal sediment transport</h1>
+    <p>I use three-dimensional coastal models and observations to study where sediment comes from, how it moves during storms, and what happens when it settles.</p>
+    <nav class="page-index" aria-label="Research projects">
+      <a href="#galveston">Galveston Bay</a>
+      <a href="#missdelta">Mississippi River Delta Front</a>
+      <a href="#beryllium">Beryllium-7 tracer</a>
+    </nav>
+  </header>
 
-<section id="galveston" class="research-block">
-  <div class="container">
-    <figure class="research-figure">
-      <img src="galveston.png" alt="Galveston Bay model domain and major river inputs">
-      <figcaption>Galveston Bay study area and numerical model domain.</figcaption>
-    </figure>
-    <div class="research-copy">
-      <p class="eyebrow">Project 01 · Galveston Bay</p>
-      <h2>Hurricane Harvey's impacts on coastal sediment dispersal</h2>
-      <p>
-        This project investigates how an extreme storm and flood reorganized sediment
-        within Galveston Bay and along the adjacent coast. Using a high-resolution
-        hydrodynamic-sediment transport model, I examine freshwater delivery, circulation,
-        bed shear stress, resuspension, erosion, deposition, and sediment exchange through
-        the tidal inlet during Hurricane Harvey.
-      </p>
-      <div class="three">
-        <div class="info"><h3>Question</h3><p>How does an extreme flood-storm event redistribute sediment within a shallow estuary?</p></div>
-        <div class="info"><h3>Approach</h3><p>Coupled numerical modeling supported by water-level, wave, suspended-sediment, and sediment-core observations.</p></div>
-        <div class="info"><h3>Focus</h3><p>Event-scale sediment fluxes, spatial erosion and deposition patterns, and post-storm seabed response.</p></div>
-      </div>
-    </div>
-  </div>
-</section>
+  <section id="galveston" class="section project-section" aria-labelledby="galveston-title">
+    <div class="container">
+      <header class="section-head">
+        <p class="eyebrow">Galveston Bay · Hurricane Harvey, 2017</p>
+        <h2 id="galveston-title">When does a flooded bay empty?</h2>
+        <p>I used a three-dimensional ROMS hydrodynamic and sediment transport model to track how river floods, wind, waves, and tides affected circulation and sediment exchange between Galveston Bay and the Texas shelf during Harvey.</p>
+      </header>
 
-<section id="missdelta" class="research-block section wash">
-  <div class="container">
-    <figure class="research-figure">
-      <img src="missdelta.png" alt="Mississippi River Delta Front numerical model domain and observation stations">
-      <figcaption>Mississippi River Delta Front model domain, bathymetry, and selected observation locations.</figcaption>
-    </figure>
-    <div class="research-copy">
-      <p class="eyebrow">Project 02 · Mississippi River Delta Front</p>
-      <h2>River-plume sedimentation on the Mississippi River Delta Front</h2>
-      <p>
-        This project examines how Mississippi River discharge, stratification, waves, tides,
-        and coastal circulation influence the transport and fate of sediment across the delta
-        front. The work emphasizes cohesive sediment behavior, resuspension, deposition,
-        consolidation, and the evolving seabed response from event to seasonal time scales.
-      </p>
-      <div class="three">
-        <div class="info"><h3>Question</h3><p>What controls the delivery, redistribution, and retention of river-borne sediment across the delta front?</p></div>
-        <div class="info"><h3>Approach</h3><p>Three-dimensional ROMS-based hydrodynamic and sediment simulations integrated with river, wave, and seabed datasets.</p></div>
-        <div class="info"><h3>Focus</h3><p>Plume structure, stratification, bed stress, cohesive sediment transport, consolidation, and seabed evolution.</p></div>
+      <div class="finding-row">
+        <div class="finding">
+          <h3>Waves lifted sediment off the bed</h3>
+          <p>Across much of the bay, waves exerted more stress on the seabed than currents did, driving most of the sediment resuspension during the storm.</p>
+        </div>
+        <div class="finding">
+          <h3>The wind shift opened a window for export</h3>
+          <p>Onshore winds initially kept coastal water levels high. After the winds shifted and water levels fell, the strongest modeled sediment export through Bolivar Roads occurred about 11 hours after peak river discharge.</p>
+        </div>
       </div>
+
+      <figure class="research-figure video-figure">
+        <h3>Watch sediment move through Galveston Bay</h3>
+        <video controls playsinline preload="metadata" poster="images/harvey-video-poster.png" width="1266" height="928" aria-label="Galveston Bay model animation during Hurricane Harvey" aria-describedby="harvey-caption">
+          <source src="images/harvey-sediment-transport.mp4" type="video/mp4">
+          <p><a href="images/harvey-sediment-transport.mp4">Open the Galveston Bay model animation (MP4)</a></p>
+        </video>
+        <figcaption id="harvey-caption">Modeled near-bed sediment concentration from August 24 to September 3, 2017. The arrows show combined wave and current bed shear stress.</figcaption>
+      </figure>
+
+      <div class="finding-row applications">
+        <div class="finding">
+          <h3>Navigation and maintenance dredging</h3>
+          <p>The model shows deposition along the Houston Ship Channel and near the inlet. Those hotspots can help guide post-storm surveys for shoaling. The simulated freshening and current patterns also help identify stretches where storm conditions could affect navigation.</p>
+          <a class="text-link" href="https://www.swg.usace.army.mil/Projects/Houston-Ship-Channel-Improvement-Project/">Houston Ship Channel Improvement Project</a>
+        </div>
+        <div class="finding">
+          <h3>Planning coastal structures</h3>
+          <p>The proposed Bolivar Roads gates sit where floodwater and sediment leave the bay. The model provides a framework for testing how different gate schedules could balance surge protection with river flood drainage and sediment flushing.</p>
+          <a class="text-link" href="https://coastaltexasproject.com/about/">Coastal Texas Project and the Bolivar Roads gates</a>
+        </div>
+      </div>
+
+      <p class="project-note">Manuscript under review at <i>Estuarine, Coastal and Shelf Science</i>.</p>
     </div>
-  </div>
-</section>
+  </section>
+
+  <section id="missdelta" class="section wash project-section" aria-labelledby="delta-title">
+    <div class="container">
+      <div class="split-feature delta-intro">
+        <div class="feature-copy">
+          <p class="eyebrow">Mississippi River Delta Front · MissDelta</p>
+          <h2 id="delta-title">How storm-reworked mud gains strength</h2>
+          <p>River plumes deliver fine sediment to the delta front, where storms erode and redeposit it. Freshly deposited mud erodes easily. As the mud consolidates, more stress is needed to move it. This erosion threshold is called the critical shear stress.</p>
+          <p>I ran a three-dimensional ROMS model of Hurricane Francine (2024) with the same winds, waves, and river inputs in both runs. With consolidation, bed resistance evolves as mud settles, is buried, and is eroded. The comparison run holds the erosion threshold fixed for each sediment class.</p>
+        </div>
+        <figure class="research-figure">
+          <a href="images/mississippi-delta-outlets.webp" aria-label="Open the Mississippi River Delta satellite image at full size">
+            <img src="images/mississippi-delta-outlets.webp" alt="Annotated satellite image of the Mississippi River Delta showing Southwest Pass, South Pass, Pass a Loutre, and other outlets" width="870" height="734" loading="lazy">
+          </a>
+          <figcaption>Mississippi River Delta satellite view with selected river outlets marked.</figcaption>
+        </figure>
+      </div>
+
+      <div class="finding-row delta-findings">
+        <div class="finding">
+          <h3>Consolidation reduced shallow bed loss</h3>
+          <p>At a station off South Pass in about 10 m of water, the peak suspended mud was roughly eight times as high in the run without consolidation. That run also had a larger bed sediment deficit after the storm.</p>
+        </div>
+        <div class="finding">
+          <h3>More mud settled offshore in the fixed-threshold run</h3>
+          <p>At a station in about 50 m of water, the suspended mud persisted after peak stress. Subsequent deposition raised bed mud mass above its starting level in the run without consolidation. The gain was smaller with consolidation.</p>
+        </div>
+      </div>
+
+      <figure class="research-figure results-figure">
+        <img src="images/francine-bed-response.webp" alt="Six model maps showing changes in surface erosion threshold and bed mud mass during Francine, immediately after the storm, and during later strengthening" width="2048" height="1160" loading="lazy">
+        <figcaption>
+          <strong>Preliminary results from the run with consolidation.</strong>
+          Changes in surface critical shear stress and total bed mud mass during Francine (Sep 10–14), immediately after (Sep 14–17), and during later strengthening (Sep 17–25).
+          <a href="images/francine-bed-response.webp">Open full-size figure</a>
+        </figcaption>
+      </figure>
+
+      <section id="beryllium" class="tracer" aria-labelledby="tracer-title">
+        <div>
+          <p class="eyebrow">Model development</p>
+          <h3 id="tracer-title">Tracing recent deposits with beryllium-7 (⁷Be)</h3>
+        </div>
+        <p>I’m testing a ⁷Be tracer module in COAWST to follow recently delivered sediment from the plume to the seabed. The goal is to compare modeled deposition and reworking with ⁷Be measurements in sediment cores.</p>
+      </section>
+    </div>
+  </section>
 </main>
 
 <footer class="footer">
   <div class="container footer-row">
-    <span>© 2026 Rongqing (Nikki) Du</span>
-    <span><a href="mailto:rdu4@lsu.edu">rdu4@lsu.edu</a></span>
+    <div>
+      <strong>Rongqing (Nikki) Du</strong>
+      <p>Louisiana State University · Baton Rouge, Louisiana</p>
+    </div>
+    <nav class="contact-links" aria-label="Contact Nikki">
+      <a href="mailto:rdu4@lsu.edu">rdu4@lsu.edu</a>
+      <a href="https://www.linkedin.com/in/rongqing-du-796134318/">LinkedIn</a>
+      <a href="https://www.instagram.com/nikki_duu/">Instagram</a>
+    </nav>
   </div>
 </footer>
 </body>

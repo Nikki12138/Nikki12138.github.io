@@ -1,17 +1,9 @@
-FLAT VERSION FOR EASY GITHUB UPLOAD
+Nikki Du's personal website
 
-Upload ALL files in this folder directly to the root of:
-Nikki12138.github.io
+The GitHub Pages site uses plain HTML and CSS. Keep the HTML pages,
+style.css, and Rongqing_Du_CV.pdf at the repository root. Keep the images and
+fonts folders beside them so the photographs, figures, animation, and
+typeface load.
 
-No folders are required.
-
-Files:
-- index.html
-- research.html
-- cv.html
-- style.css
-- profile.png
-- galveston.png
-- missdelta.png
-- Rongqing_Du_CV.pdf
-- README.txt
+Open index.html in your browser to preview the site locally. Edit
+style.css to change the palette, typography, and spacing.
